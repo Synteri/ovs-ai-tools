@@ -10,6 +10,8 @@ This repository serves as a live log and portfolio of the "good first issues" an
 
 [Branch Check](branch-check/) checks location exports for repeated IDs and shared websites before a CRM import. The offline checker is free. Optional custom column mapping is $19 USD per layout plus applicable tax.
 
+[Bid Check](bid-check/) helps cleaning contractors track the Monroe, CT walkthrough, revised pricing form and sealed proposal deadline. The offline worksheet includes a proposal security calculator.
+
 ## Tracked Pull Requests
 *(This section is automatically updated by the OVS Swarm as Pull Requests are successfully merged upstream).*
 
