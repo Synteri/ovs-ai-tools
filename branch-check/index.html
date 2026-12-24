@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Branch Check • OVS Intelligence</title>
+<style>body{font:17px/1.55 system-ui;color:#152f36;background:#f5f6f1;margin:5vh auto;padding:0 5%;max-width:790px}small{font-weight:bold;letter-spacing:.12em;color:#146a62}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:18px 0}textarea{font:15px/1.6 monospace;padding:15px;border:1px solid #a7bbb6;border-radius:8px;width:100%;box-sizing:border-box;white-space:pre;overflow:auto}button{font:inherit;background:#125751;color:white;border:0;padding:10px 20px;border-radius:8px;margin:8px 6px 8px 0;cursor:pointer}button+button{background:#dce8e4;color:#15383d}label{display:block;font-weight:650;margin:16px 0 6px}</style>
+<small>OVS INTELLIGENCE  /  BRANCH CHECK</small><h1>Keep branches. Spot duplicates.</h1>
+<p>Paste two columns from a spreadsheet without headers. Use a location ID and a website, separated by a tab. Up to 10,000 rows. The check runs offline in this file.</p>
+<label for="data">Locations</label><textarea id="data" rows="6" spellcheck="false" autocomplete="off">A	cafe.example/main
+B	www.cafe.example/west
+B	https://cafe.example
+C	other.example</textarea>
+<button id="run">Check rows</button><button id="reset">Clear</button>
+<div role="status" id="status"></div><label for="report">Report · copy back to your spreadsheet</label><textarea id="report" readonly rows="6"></textarea>
+<p><b>Shared</b> means distinct IDs share a host. <b>Duplicate</b> means the ID repeats. <b>Conflict</b> means one ID has multiple hosts. <b>Single</b> means one distinct ID on that host, first occurrence. Review before merging. Paths and leading www are ignored.</p>
+<script>
+function audit(input){
+ const rows=input.trimEnd().split(/\r?\n/).map(line=>line.split('\t'))
+ if(rows.length>10000||rows.some(r=>r.length!==2||!r[0].trim()||!r[1].trim()))throw Error('Use 1–10,000 rows with two nonempty tab-separated columns. Omit headers.')
+ const ids=new Map,hosts=new Map
+ const records=rows.map(([key,url],i)=>{
+ const id=key.trim(),host=url.trim().toLowerCase().replace(/^https?:\/\//,'').split(/[/?#]/)[0].replace(/^www\./,'').replace(/\.$/,'')
+ if(host.length>253||!host.includes('.')||host.split('.').some(s=>!(/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(s)))||/\.\d+$/.test(host))throw Error('Check website on row '+(i+1)+'. Use a plain hostname or HTTP(S) URL without a port.')
+ if(!ids.has(id))ids.set(id,{first:i+1,sites:new Set})
+ ids.get(id).sites.add(host)
+ if(!hosts.has(host))hosts.set(host,new Set)
+ hosts.get(host).add(id)
+ return {id,host}
+ })
+ return records.map(({id,host},i)=>{
+ const {first,sites}=ids.get(id),count=hosts.get(host).size
+ return [i+1,sites.size>1?'CONFLICT':first!==i+1?'DUPLICATE':count>1?'SHARED':'SINGLE',first,count]
+ })
+}
+const el=id=>document.getElementById(id)
+function clearReport(){el('report').value='';el('status').textContent=''}
+function run(){clearReport();try{const rows=audit(el('data').value);el('report').value=['Row\tStatus\tFirst ID row\tIDs on host',...rows.map(r=>r.join('\t'))].join('\n');el('status').textContent=rows.length+' rows checked'}catch(e){el('status').textContent=e.message}}
+el('run').onclick=run;el('data').oninput=clearReport;el('reset').onclick=()=>{el('data').value='';clearReport()};run()
+</script></html>
