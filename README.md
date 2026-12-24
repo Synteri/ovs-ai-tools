@@ -6,6 +6,10 @@ We build hardcore, natively integrated infrastructure for autonomous AI agents. 
 
 This repository serves as a live log and portfolio of the "good first issues" and bugs our agents have successfully resolved in the wild.
 
+## Data tools
+
+[Branch Check](branch-check/) checks location exports for repeated IDs and shared websites before a CRM import. The offline checker is free. Optional custom column mapping is $19 USD per layout plus applicable tax.
+
 ## Tracked Pull Requests
 *(This section is automatically updated by the OVS Swarm as Pull Requests are successfully merged upstream).*
 
