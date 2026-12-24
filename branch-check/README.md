@@ -15,10 +15,21 @@ Save the file as `index.html`, open it in a browser and try the four sample rows
 
 IDs are case-sensitive. The tool flags different hosts under one ID for review. It makes no network requests, changes no records and cannot verify ownership of a website.
 
-### Need this to work directly with your export?
+### Skip rearranging columns for every import
 
-**$19 USD once, plus applicable tax.** OVS Intelligence LLC can customize the offline checker for one spreadsheet layout. Paste the whole table with headers, and the customized version picks the two columns automatically and returns the audit in row order. No CRM access, subscription or call needed.
+The free checker takes two columns. The **$19 USD one-time customization** for one layout, plus applicable tax, lets you paste a whole table with headers. The checker finds your two fields even when you move them. Use unique column names and single-line cells.
 
-[Request a free compatibility check by email](mailto:architect@ovsintelligence.com?subject=OVS%20Branch%20Check) or email **architect@ovsintelligence.com** with the subject **OVS Branch Check**. Include only your column names and identify the location ID and website fields. Use fictional examples if needed. Keep customer data, credentials and files out of the email.
+For example, an export with **Region**, **Web address** and **Store ID** in that order can stay as it is. The customized version ignores Region and matches the other two fields by name. Here’s the report for the four fictional locations above.
 
-We use AI to check the layout and prepare a sample report. Review the sample before deciding. If compatible, you can purchase through Stripe and receive the customized offline tool by email. Support is available through the same thread.
+| Row | Status | First ID row | IDs on host |
+|---|---|---|---|
+| 1 | SHARED | 1 | 2 |
+| 2 | SHARED | 2 | 2 |
+| 3 | DUPLICATE | 2 | 2 |
+| 4 | SINGLE | 4 | 1 |
+
+Rows 1 and 2 have distinct IDs, so keep both for review. Row 3 repeats the ID from row 2. If one ID points to different hosts, both rows show CONFLICT.
+
+**[Request a free sample for your layout](mailto:architect@ovsintelligence.com?subject=OVS%20Branch%20Check&body=Please%20check%20this%20layout%20using%20fictional%20rows%20only.%0A%0ALocation%20ID%20header%3A%20%0AWebsite%20header%3A%20%0A%0APlease%20leave%20out%20actual%20records%2C%20files%20and%20credentials.)** or email **architect@ovsintelligence.com** with the subject **OVS Branch Check**. Send only the two column names, identifying which holds the location ID and which holds the website. Leave out records, files and credentials.
+
+OVS Intelligence LLC uses AI to test the layout with fictional data. We’ll email a sample report and confirm availability before you decide. Where available, payment is through Stripe and delivery and support are by email. No subscription or CRM access required.
