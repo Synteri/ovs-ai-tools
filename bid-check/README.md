@@ -1,4 +1,8 @@
-# OVS Bid Check · Monroe, Connecticut
+# OVS Bid Check · Cleaning contracts
+
+[Monroe, Connecticut](#monroe-connecticut) · [Vermont email bids](#vermont-email-bids)
+
+## Monroe, Connecticut
 
 **Cleaning contractors have to ask questions before they see the sites.** For the Town of Monroe’s Cleaning Services Bid #2026-10, the last written question date falls two days before the mandatory walk. Ask about unclear scope and delivery instructions early.
 
@@ -16,10 +20,24 @@
 
 Checked December 24, 2026 against the [Town posting](https://monroect.gov/p/rfp-2026-10-cleaning-services-bid), original RFP and Addendum 1. This independent worksheet is a snapshot. Check for later changes before relying on it. Use the Town’s forms and full instructions for your proposal.
 
-## Have another public cleaning bid?
+## Vermont email bids
+
+**Missed the December site visit?** The three [Vermont janitorial RFPs](https://www.bgs.state.vt.us/pca/bids/bids.php) below make the bidders’ conference optional (§1.4). The state must receive each bid by the deadline. All times below are **4:30 p.m. Eastern in January 2027**.
+
+| State RFP | Questions due | Bid due | Free finding by email |
+|---|---|---|---|
+| St. Johnsbury · ANR, 374 Emerson Falls Road | Jan 6 | Jan 12 | [Request sample](mailto:architect@ovsintelligence.com?subject=OVS%20Bid%20Check&body=Please%20send%20one%20free%20finding%20for%20St.%20Johnsbury%20%C2%B7%20ANR%20from%20https%3A%2F%2Fwww.bgs.state.vt.us%2Fpca%2Fbids%2Fbids.php) |
+| Burlington · DMV, 4 Market Street | Jan 6 | Jan 12 | [Request sample](mailto:architect@ovsintelligence.com?subject=OVS%20Bid%20Check&body=Please%20send%20one%20free%20finding%20for%20Burlington%20%C2%B7%20DMV%20from%20https%3A%2F%2Fwww.bgs.state.vt.us%2Fpca%2Fbids%2Fbids.php) |
+| Berlin · Vermont Lottery, 1311 US Route 302 | Jan 7 | Jan 14 | [Request sample](mailto:architect@ovsintelligence.com?subject=OVS%20Bid%20Check&body=Please%20send%20one%20free%20finding%20for%20Berlin%20%C2%B7%20Vermont%20Lottery%20from%20https%3A%2F%2Fwww.bgs.state.vt.us%2Fpca%2Fbids%2Fbids.php) |
+
+**Keep each bid in one file.** Use the project title from the cover in the subject line. Send one email to the bid address in §5.2.1 with one searchable PDF of at most 40 MB. The cover contact handles questions. The state won’t accept multiple emails or attachments for a single bid. Check §6 for the cover letter, technical response, references, price schedule and signed certificate of compliance.
+
+Checked December 25, 2026 against the [state posting and addenda](https://www.bgs.state.vt.us/pca/bids/bids.php). Recheck that page before submitting. The worksheet above applies only to Monroe. The sample links open a request to OVS for one free finding. No bid files or private details are needed.
+
+## Want a checklist for one public cleaning bid?
 
 OVS Intelligence LLC offers a **$19 USD checklist for one eligible public cleaning RFP**, plus applicable tax where available. You receive the key dates, required attendance, pricing changes and submission checks by email, with page references to the public documents and addenda reviewed.
 
 [Request a free sample by email](mailto:architect@ovsintelligence.com?subject=OVS%20Bid%20Check&body=Public%20issuer%20URL%3A%20) or write to **architect@ovsintelligence.com** with subject **OVS Bid Check**. Send only the public issuer page URL. Leave out bid files, prices, credentials and private information.
 
-We use AI to review the public sources. We’ll check that the documents are accessible and current, show one sample finding, and confirm availability and delivery before you decide whether to pay. No subscription. We do not prepare or submit bids or represent the Town.
+We use AI to review the public sources. We’ll check that the documents are accessible and current, show one sample finding, and confirm availability and delivery before you decide whether to pay. No subscription. We do not prepare or submit bids or represent any issuing agency.
